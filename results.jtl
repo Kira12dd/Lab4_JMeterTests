@@ -1,0 +1,211 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796780023234,1516,Відкриття головної сторінки,200,OK,Thread Group 1-1,text,true,,29719,465,4,4,https://censor.net/,1515,0,1343
+1796780021118,1516,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,29719,465,4,4,null,1515,2117,1343
+1796780024121,712,Відкриття головної сторінки,200,OK,Thread Group 1-2,text,true,,29770,465,4,4,https://censor.net/,712,0,547
+1796780022111,712,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,29770,465,4,4,null,712,2011,547
+1796780025122,284,Відкриття головної сторінки,200,OK,Thread Group 1-3,text,true,,29719,465,5,5,https://censor.net/,284,0,114
+1796780023111,284,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,29719,465,5,5,null,284,2012,114
+1796780026107,420,Відкриття головної сторінки,200,OK,Thread Group 1-4,text,true,,29720,465,6,6,https://censor.net/,420,0,252
+1796780024104,420,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,29720,465,6,6,null,420,2003,252
+1796780026755,97,Перехід на новину,204,No Content,Thread Group 1-1,text,true,,342,957,6,6,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780026835,52,Перехід на новину,204,No Content,Thread Group 1-2,text,true,,342,957,6,6,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780027121,313,Відкриття головної сторінки,200,OK,Thread Group 1-5,text,true,,29719,465,7,7,https://censor.net/,313,0,119
+1796780025104,313,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,29719,465,7,7,null,313,2018,119
+1796780027407,81,Перехід на новину,204,No Content,Thread Group 1-3,text,true,,342,957,7,7,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780028120,425,Відкриття головної сторінки,200,OK,Thread Group 1-6,text,true,,29720,465,8,8,https://censor.net/,424,0,160
+1796780026105,425,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-6,,true,,29720,465,8,8,null,424,2017,160
+1796780028528,56,Перехід на новину,204,No Content,Thread Group 1-4,text,true,,342,957,8,8,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780028854,240,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-1,text,true,,17096,582,8,8,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,240,0,0
+1796780028889,236,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-2,text,true,,17108,582,9,9,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,236,0,0
+1796780029117,264,Відкриття головної сторінки,200,OK,Thread Group 1-7,text,true,,29720,465,9,9,https://censor.net/,264,0,105
+1796780027104,264,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-7,,true,,29720,465,9,9,null,264,2013,105
+1796780029435,61,Перехід на новину,204,No Content,Thread Group 1-5,text,true,,342,957,9,9,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780029490,208,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-3,text,true,,17094,582,9,9,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,207,0,0
+1796780030118,334,Відкриття головної сторінки,200,OK,Thread Group 1-8,text,true,,29805,465,10,10,https://censor.net/,334,0,166
+1796780028105,334,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-8,,true,,29805,465,10,10,null,334,2014,166
+1796780030560,71,Перехід на новину,204,No Content,Thread Group 1-6,text,true,,342,957,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780030593,213,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-4,text,true,,17110,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,213,0,0
+1796780031105,114,Оновлення лічильника переглядів,200,OK,Thread Group 1-1,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,113,0,0
+1796780031137,132,Оновлення лічильника переглядів,200,OK,Thread Group 1-2,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,132,0,0
+1796780031106,287,Відкриття головної сторінки,200,OK,Thread Group 1-9,text,true,,29720,465,10,10,https://censor.net/,287,0,133
+1796780029100,287,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-9,,true,,29720,465,10,10,null,287,2007,133
+1796780031393,57,Перехід на новину,204,No Content,Thread Group 1-7,text,true,,342,957,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780031506,245,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-5,text,true,,17074,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,245,0,0
+1796780031715,161,Оновлення лічильника переглядів,200,OK,Thread Group 1-3,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,161,0,0
+1796780032118,277,Відкриття головної сторінки,200,OK,Thread Group 1-10,text,true,,29720,465,10,10,https://censor.net/,277,0,107
+1796780030102,277,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-10,,true,,29720,465,10,10,null,277,2016,107
+1796780032456,95,Перехід на новину,204,No Content,Thread Group 1-8,text,true,,342,957,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780032649,207,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-6,text,true,,17071,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,207,0,0
+1796780032811,194,Оновлення лічильника переглядів,200,OK,Thread Group 1-4,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,193,0,0
+1796780033228,176,Завантаження коментарів до новини,200,OK,Thread Group 1-1,text,true,,5379,625,10,10,https://censor.net/ua/__ajax/a5,176,0,0
+1796780024753,627,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,23163,2632,10,10,null,529,8025,0
+1796780033403,72,Перехід на новину,204,No Content,Thread Group 1-9,text,true,,342,957,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780033276,200,Завантаження коментарів до новини,200,OK,Thread Group 1-2,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,200,0,0
+1796780024835,620,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,21984,2632,10,10,null,568,8021,0
+1796780033467,211,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-7,text,true,,17107,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,211,0,0
+1796780033754,136,Оновлення лічильника переглядів,200,OK,Thread Group 1-5,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,135,0,0
+1796780033882,142,Завантаження коментарів до новини,200,OK,Thread Group 1-3,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,142,0,0
+1796780025407,592,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,21970,2632,10,10,null,510,8026,0
+1796780034409,128,Перехід на новину,204,No Content,Thread Group 1-10,text,true,,342,957,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780034555,271,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-8,text,true,,17100,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,271,0,0
+1796780034864,104,Оновлення лічильника переглядів,200,OK,Thread Group 1-6,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,104,0,0
+1796780035008,229,Завантаження коментарів до новини,200,OK,Thread Group 1-4,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,229,0,0
+1796780026527,692,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,21986,2632,10,10,null,635,8018,0
+1796780035408,184,Відкриття головної сторінки,200,OK,Thread Group 1-1,text,true,,29719,514,10,10,https://censor.net/,184,0,0
+1796780033405,184,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,29719,514,10,10,null,184,2003,0
+1796780035486,175,Відкриття головної сторінки,200,OK,Thread Group 1-2,text,true,,29719,514,10,10,https://censor.net/,175,0,0
+1796780033476,175,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,29719,514,10,10,null,175,2011,0
+1796780035486,236,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-9,text,true,,17104,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,236,0,0
+1796780035691,137,Оновлення лічильника переглядів,200,OK,Thread Group 1-7,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,136,0,0
+1796780035896,147,Завантаження коментарів до новини,200,OK,Thread Group 1-5,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,147,0,0
+1796780027434,589,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,21950,2632,10,10,null,527,8019,0
+1796780036038,170,Відкриття головної сторінки,200,OK,Thread Group 1-3,text,true,,29748,514,10,10,https://censor.net/,170,0,0
+1796780034025,170,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,29748,514,10,10,null,170,2013,0
+1796780036546,219,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-10,text,true,,17100,582,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,219,0,0
+1796780036850,106,Оновлення лічильника переглядів,200,OK,Thread Group 1-8,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,106,0,0
+1796780036976,205,Завантаження коментарів до новини,200,OK,Thread Group 1-6,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,205,0,0
+1796780028546,587,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-6,,true,,21947,2632,10,10,null,516,8049,0
+1796780037248,170,Відкриття головної сторінки,200,OK,Thread Group 1-4,text,true,,30890,514,10,10,https://censor.net/,170,0,0
+1796780035238,170,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30890,514,10,10,null,170,2011,0
+1796780037599,64,Перехід на новину,204,No Content,Thread Group 1-1,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780037678,66,Перехід на новину,204,No Content,Thread Group 1-2,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780037726,114,Оновлення лічильника переглядів,200,OK,Thread Group 1-9,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,114,0,0
+1796780037836,159,Завантаження коментарів до новини,200,OK,Thread Group 1-7,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,159,0,0
+1796780029381,564,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-7,,true,,21983,2632,10,10,null,506,8050,0
+1796780038046,176,Відкриття головної сторінки,200,OK,Thread Group 1-5,text,true,,29719,514,10,10,https://censor.net/,175,0,0
+1796780036044,176,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,29719,514,10,10,null,175,2002,0
+1796780038221,58,Перехід на новину,204,No Content,Thread Group 1-3,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780038780,116,Оновлення лічильника переглядів,200,OK,Thread Group 1-10,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,115,0,0
+1796780038969,164,Завантаження коментарів до новини,200,OK,Thread Group 1-8,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,164,0,0
+1796780030453,636,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-8,,true,,21976,2632,10,10,null,541,8043,0
+1796780039193,266,Відкриття головної сторінки,200,OK,Thread Group 1-6,text,true,,30894,514,10,10,https://censor.net/,266,0,0
+1796780037183,266,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-6,,true,,30894,514,10,10,null,266,2010,0
+1796780039434,103,Перехід на новину,204,No Content,Thread Group 1-4,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780039673,278,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-1,text,true,,16940,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,278,0,0
+1796780039850,192,Завантаження коментарів до новини,200,OK,Thread Group 1-9,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,191,0,0
+1796780031395,614,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-9,,true,,21980,2632,10,10,null,541,8056,0
+1796780039753,288,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-2,text,true,,16940,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,288,0,0
+1796780040010,242,Відкриття головної сторінки,200,OK,Thread Group 1-7,text,true,,29727,514,10,10,https://censor.net/,242,0,0
+1796780037996,242,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-7,,true,,29727,514,10,10,null,242,2015,0
+1796780040225,111,Перехід на новину,204,No Content,Thread Group 1-5,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780040290,247,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-3,text,true,,16952,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,246,0,0
+1796780040898,241,Завантаження коментарів до новини,200,OK,Thread Group 1-10,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,241,0,0
+1796780032396,704,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-10,,true,,21976,2632,10,10,null,575,8040,0
+1796780041141,298,Відкриття головної сторінки,200,OK,Thread Group 1-8,text,true,,29720,514,10,10,https://censor.net/,298,0,0
+1796780039134,298,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-8,,true,,29720,514,10,10,null,298,2008,0
+1796780041461,174,Перехід на новину,204,No Content,Thread Group 1-6,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780041542,199,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-4,text,true,,16939,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,199,0,0
+1796780041957,284,Оновлення лічильника переглядів,200,OK,Thread Group 1-1,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,283,0,0
+1796780042078,266,Оновлення лічильника переглядів,200,OK,Thread Group 1-2,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,262,0,0
+1796780042254,91,Перехід на новину,204,No Content,Thread Group 1-7,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780042078,278,Відкриття головної сторінки,200,OK,Thread Group 1-9,text,true,,29720,514,10,10,https://censor.net/,278,0,0
+1796780040066,278,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-9,,true,,29720,514,10,10,null,278,2013,0
+1796780042355,183,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-5,text,true,,16940,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,183,0,0
+1796780042542,197,Оновлення лічильника переглядів,200,OK,Thread Group 1-3,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,197,0,0
+1796780043150,202,Відкриття головної сторінки,200,OK,Thread Group 1-10,text,true,,29832,514,10,10,https://censor.net/,201,0,0
+1796780041141,202,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-10,,true,,29832,514,10,10,null,201,2009,0
+1796780043443,90,Перехід на новину,204,No Content,Thread Group 1-8,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780043650,188,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-6,text,true,,16940,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,188,0,0
+1796780043763,188,Оновлення лічильника переглядів,200,OK,Thread Group 1-4,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,188,0,0
+1796780044255,193,Завантаження коментарів до новини,200,OK,Thread Group 1-1,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,193,0,0
+1796780035592,819,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,21816,2730,10,10,null,754,8038,0
+1796780044367,168,Перехід на новину,204,No Content,Thread Group 1-9,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780044352,183,Завантаження коментарів до новини,200,OK,Thread Group 1-2,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,183,0,0
+1796780035662,803,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,21816,2730,10,10,null,733,8071,0
+1796780044367,189,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-7,text,true,,16886,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,188,0,0
+1796780044543,105,Оновлення лічильника переглядів,200,OK,Thread Group 1-5,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,105,0,0
+1796780044749,185,Завантаження коментарів до новини,200,OK,Thread Group 1-3,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,185,0,0
+1796780036208,687,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,21828,2730,10,10,null,628,8039,0
+1796780045356,5780,Перехід на новину,204,No Content,Thread Group 1-10,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780046561,4589,Оновлення лічильника переглядів,200,OK,Thread Group 1-7,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,4588,0,0
+1796780045841,5403,Оновлення лічильника переглядів,200,OK,Thread Group 1-6,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,5402,0,0
+1796780046935,4313,Відкриття головної сторінки,200,OK,Thread Group 1-3,text,true,,29719,514,10,10,https://censor.net/,4313,0,0
+1796780044934,4313,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,29719,514,10,10,null,4313,2003,0
+1796780045954,5306,Завантаження коментарів до новини,200,OK,Thread Group 1-4,text,true,,5362,625,10,10,https://censor.net/ua/__ajax/a5,5306,0,0
+1796780037419,5796,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,22989,2730,10,10,null,5693,8045,0
+1796780046650,4687,Завантаження коментарів до новини,200,OK,Thread Group 1-5,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,4687,0,0
+1796780038223,5086,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,21816,2730,10,10,null,4975,8029,0
+1796780046547,4791,Відкриття головної сторінки,200,OK,Thread Group 1-2,text,true,,29720,514,10,10,https://censor.net/,4791,0,0
+1796780044536,4791,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,29720,514,10,10,null,4791,2012,0
+1796780045547,5794,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-8,text,true,,16942,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,5794,0,0
+1796780046546,4795,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-9,text,true,,16939,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,4795,0,0
+1796780046450,5092,Відкриття головної сторінки,200,OK,Thread Group 1-1,text,true,,29720,514,10,10,https://censor.net/,5092,0,0
+1796780044449,5092,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,29720,514,10,10,null,5092,2002,0
+1796780053151,188,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-10,text,true,,16938,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,188,0,0
+1796780053152,193,Завантаження коментарів до новини,200,OK,Thread Group 1-7,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,193,0,0
+1796780040253,5062,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-7,,true,,21762,2730,10,10,null,4969,8031,0
+1796780053248,188,Завантаження коментарів до новини,200,OK,Thread Group 1-6,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,188,0,0
+1796780039459,5953,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-6,,true,,21816,2730,10,10,null,5778,8025,0
+1796780053264,176,Перехід на новину,204,No Content,Thread Group 1-3,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780053345,108,Перехід на новину,204,No Content,Thread Group 1-2,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780053344,197,Оновлення лічильника переглядів,200,OK,Thread Group 1-8,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,196,0,0
+1796780053344,199,Оновлення лічильника переглядів,200,OK,Thread Group 1-9,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,196,0,0
+1796780053264,288,Відкриття головної сторінки,200,OK,Thread Group 1-4,text,true,,29720,514,10,10,https://censor.net/,287,0,0
+1796780051260,288,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,29720,514,10,10,null,287,2004,0
+1796780053552,90,Перехід на новину,204,No Content,Thread Group 1-1,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780053345,298,Відкриття головної сторінки,200,OK,Thread Group 1-5,text,true,,29719,514,10,10,https://censor.net/,298,0,0
+1796780051338,298,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,29719,514,10,10,null,298,2008,0
+1796780055344,117,Оновлення лічильника переглядів,200,OK,Thread Group 1-10,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,117,0,0
+1796780055360,192,Відкриття головної сторінки,200,OK,Thread Group 1-7,text,true,,29720,514,10,10,https://censor.net/,192,0,0
+1796780053346,192,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-7,,true,,29720,514,10,10,null,192,2015,0
+1796780055456,191,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-3,text,true,,16939,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,191,0,0
+1796780055456,192,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-2,text,true,,16939,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,192,0,0
+1796780055440,209,Відкриття головної сторінки,200,OK,Thread Group 1-6,text,true,,29719,514,10,10,https://censor.net/,209,0,0
+1796780053437,209,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-6,,true,,29719,514,10,10,null,209,2003,0
+1796780055567,173,Перехід на новину,204,No Content,Thread Group 1-4,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780055646,95,Перехід на новину,204,No Content,Thread Group 1-5,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780055551,191,Завантаження коментарів до новини,200,OK,Thread Group 1-9,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,190,0,0
+1796780055551,191,Завантаження коментарів до новини,200,OK,Thread Group 1-8,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,191,0,0
+1796780042357,5353,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-9,,true,,21815,2730,10,10,null,5181,8032,0
+1796780041440,6272,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-8,,true,,21818,2730,10,10,null,6181,8031,0
+1796780055646,199,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-1,text,true,,16999,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,199,0,0
+1796780057466,176,Завантаження коментарів до новини,200,OK,Thread Group 1-10,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,176,0,0
+1796780043352,6261,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-10,,true,,21814,2730,10,10,null,481,8030,0
+1796780057563,172,Перехід на новину,204,No Content,Thread Group 1-7,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780057659,76,Перехід на новину,204,No Content,Thread Group 1-6,text,true,,342,1006,10,10,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780057659,175,Оновлення лічильника переглядів,200,OK,Thread Group 1-2,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,175,0,0
+1796780057659,175,Оновлення лічильника переглядів,200,OK,Thread Group 1-3,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,175,0,0
+1796780057752,198,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-5,text,true,,16938,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,198,0,0
+1796780057752,198,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-4,text,true,,16938,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,198,0,0
+1796780057752,206,Відкриття головної сторінки,200,OK,Thread Group 1-8,text,true,,29719,514,10,10,https://censor.net/,206,0,0
+1796780055743,206,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-8,,true,,29719,514,10,10,null,206,2009,0
+1796780057847,199,Оновлення лічильника переглядів,200,OK,Thread Group 1-1,bin,true,,346,468,10,10,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,198,0,0
+1796780057752,294,Відкриття головної сторінки,200,OK,Thread Group 1-9,text,true,,29719,514,10,10,https://censor.net/,294,0,0
+1796780055743,294,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-9,,true,,29719,514,10,10,null,294,2010,0
+1796780059655,184,Відкриття головної сторінки,200,OK,Thread Group 1-10,text,true,,30914,514,10,10,https://censor.net/,184,0,0
+1796780057644,184,,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-10,,true,,30914,514,10,10,null,184,2011,0
+1796780059751,188,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-6,text,true,,16998,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,188,0,0
+1796780059751,191,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-7,text,true,,16939,631,10,10,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,191,0,0
+1796780059846,194,Завантаження коментарів до новини,200,OK,Thread Group 1-2,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,194,0,0
+1796780059846,194,Завантаження коментарів до новини,200,OK,Thread Group 1-3,text,true,,4188,625,10,10,https://censor.net/ua/__ajax/a5,194,0,0
+1796780051340,669,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,21815,2730,10,10,null,561,8032,0
+1796780051250,736,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,21815,2730,10,10,null,560,8055,0
+1796780059974,167,Перехід на новину,204,No Content,Thread Group 1-8,text,true,,342,1006,8,8,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780059958,183,Оновлення лічильника переглядів,200,OK,Thread Group 1-4,bin,true,,346,468,8,8,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,183,0,0
+1796780059957,184,Оновлення лічильника переглядів,200,OK,Thread Group 1-5,bin,true,,346,468,8,8,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,184,0,0
+1796780060049,92,Перехід на новину,204,No Content,Thread Group 1-9,text,true,,342,1006,8,8,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780060048,189,Завантаження коментарів до новини,200,OK,Thread Group 1-1,text,true,,4188,625,8,8,https://censor.net/ua/__ajax/a5,189,0,0
+1796780051544,677,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,21875,2730,8,8,null,586,8017,0
+1796780061842,66,Перехід на новину,204,No Content,Thread Group 1-10,text,true,,342,1006,7,7,https://censor.net/cdn-cgi/rum?,0,0,0
+1796780061953,103,Оновлення лічильника переглядів,200,OK,Thread Group 1-7,bin,true,,346,468,7,7,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,96,0,0
+1796780061954,185,Оновлення лічильника переглядів,200,OK,Thread Group 1-6,bin,true,,346,468,7,7,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,184,0,0
+1796780062145,191,Завантаження коментарів до новини,200,OK,Thread Group 1-4,text,true,,4188,625,7,7,https://censor.net/ua/__ajax/a5,191,0,0
+1796780062145,191,Завантаження коментарів до новини,200,OK,Thread Group 1-5,text,true,,4188,625,7,7,https://censor.net/ua/__ajax/a5,191,0,0
+1796780053552,745,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,21814,2730,7,7,null,572,8039,0
+1796780053644,668,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,21814,2730,7,7,null,573,8024,0
+1796780062145,291,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-8,text,true,,16941,631,5,5,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,291,0,0
+1796780062145,291,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-9,text,true,,16942,631,5,5,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,291,0,0
+1796780063921,218,Сторінка новини (бюджет Львова),200,OK,Thread Group 1-10,text,true,,16940,631,5,5,https://censor.net/ua/news/4037698/lviv-mozhe-vtratyty-3-mlrd-hrn-reversnoi-dotatsii-za-proiektom-derzhbiudzhetu-sadovyi-zaklykav,218,0,0
+1796780064144,194,Завантаження коментарів до новини,200,OK,Thread Group 1-6,text,true,,4188,625,5,5,https://censor.net/ua/__ajax/a5,194,0,0
+1796780064065,273,Завантаження коментарів до новини,200,OK,Thread Group 1-7,text,true,,4188,625,5,5,https://censor.net/ua/__ajax/a5,273,0,0
+1796780055649,643,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-6,,true,,21874,2730,5,5,null,566,8047,0
+1796780055553,739,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-7,,true,,21815,2730,5,5,null,560,8047,0
+1796780064438,105,Оновлення лічильника переглядів,200,OK,Thread Group 1-8,bin,true,,346,468,3,3,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,105,0,0
+1796780064438,113,Оновлення лічильника переглядів,200,OK,Thread Group 1-9,bin,true,,346,468,3,3,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,113,0,0
+1796780066142,194,Оновлення лічильника переглядів,200,OK,Thread Group 1-10,bin,true,,346,468,3,3,https://censor.net/__ajax/update_hits3/1/8/4037698/3/83307,194,0,0
+1796780066559,177,Завантаження коментарів до новини,200,OK,Thread Group 1-8,text,true,,4188,625,3,3,https://censor.net/ua/__ajax/a5,177,0,0
+1796780057958,740,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-8,,true,,21817,2730,3,3,null,573,8038,0
+1796780066558,280,Завантаження коментарів до новини,200,OK,Thread Group 1-9,text,true,,4188,625,2,2,https://censor.net/ua/__ajax/a5,280,0,0
+1796780058047,776,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-9,,true,,21818,2730,2,2,null,684,8016,0
+1796780068346,191,Завантаження коментарів до новини,200,OK,Thread Group 1-10,text,true,,4188,625,1,1,https://censor.net/ua/__ajax/a5,191,0,0
+1796780059840,669,,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-10,,true,,21816,2730,1,1,null,603,8029,0
