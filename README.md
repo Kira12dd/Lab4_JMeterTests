@@ -1,12 +1,12 @@
 # Lab4_JMeterTests
 
-Лабораторна робота №4 (Варіант 5): тестування продуктивності веб порталу [censor.net](https://censor.net/) з використанням **Apache JMeter 5.6.3**.
+Лабораторна робота №4 (Варіант 5): тестування продуктивності вебпорталу [censor.net](https://censor.net/) з використанням **Apache JMeter 5.6.3**.
 
 ## Вміст репозиторію
-- `lab4_censor.jmx` — тестовий план JMeter (записаний сценарій перегляду новин із використанням `HTTP Request Defaults`, `HTTP Cookie Manager`, `Thread Group` та `Constant Timer`).
+- `lab4_censor.jmx` — тестовий план JMeter (записаний сценарій перегляду новин із використанням `HTTP Request Defaults`, `HTTP Cookie Manager`, `Thread Group` та `Constant Timer` 2000 мс).
 - `results.jtl` — журнал сирих результатів виконання навантажувального тесту.
+- `report_censor/` — згенерований HTML-дашборд із графіками та зведеною статистикою ([index.html](./report_censor/index.html)).
 
-## Параметри навантаження та результати
-- **Конфігурація:** 10 віртуальних користувачів (`Threads`), період розгону 10 с (`Ramp-up`), 3 ітерації (`Loop Count`).
-- **Сценарій:** відкриття головної сторінки, перехід на сторінку новини, AJAX-запити оновлення лічильника переглядів та завантаження коментарів.
-- **Підсумок:** виконано 150 HTTP-запитів із 0% помилок (`200 OK` / `204 No Content`), середній час відгуку ~522 мс.
+## Запуск тесту (CLI-режим)
+```bash
+jmeter -n -t lab4_censor.jmx -l results.jtl -e -o report_censor
